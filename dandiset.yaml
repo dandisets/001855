@@ -66,6 +66,8 @@ contributor:
   identifier: https://ror.org/04xeg9z08
   includeInCitation: true
   name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
   schemaKey: Organization
   url: https://www.nimh.nih.gov/
 dateCreated: '2026-05-27T21:20:19.405095+00:00'
