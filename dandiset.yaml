@@ -8,12 +8,37 @@ access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  numberOfBytes: 0
-  numberOfFiles: 0
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: current clamp technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: voltage clamp technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 3157927742
+  numberOfFiles: 50
+  numberOfSubjects: 5
   schemaKey: AssetsSummary
-citation: Gonzalez, Limary; Lee, Brian; Kalmbach, Brian; Dalley, Rachel ; Lein, Ed;
-  Allen Institute for Brian Science; National Institute of Mental Health (2026) 20260623_AIBS_Patchseq_BICAN_HMBA_human
-  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001855/draft
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_9606
+    name: Homo sapiens - Human
+    schemaKey: SpeciesType
+  variableMeasured:
+  - CurrentClampStimulusSeries
+  - VoltageClampStimulusSeries
+  - CurrentClampSeries
+  - ProcessingModule
+  - VoltageClampSeries
+citation: Gonzalez, Limary; Lee, Brian; Allen Institute for Brian Science; National
+  Institute of Mental Health; Cohen, Jeremiah; Chandrashekar, Jayaram ; Isogai, Yoh  (2026)
+  20260623_AIBS_Patchseq_BICAN_human (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001855/draft
 contributor:
 - affiliation: []
   awardNumber: UM1MH130981
@@ -33,30 +58,6 @@ contributor:
   - dcite:ContactPerson
   schemaKey: Person
 - awardNumber: UM1MH130981
-  email: briank@alleninstitute.org
-  identifier: 0000-0003-3136-8097
-  includeInCitation: true
-  name: Kalmbach, Brian
-  roleName:
-  - dcite:ContactPerson
-  schemaKey: Person
-- awardNumber: UM1MH130981
-  email: racheld@alleninstitute.org
-  identifier: 0000-0001-7461-7845
-  includeInCitation: true
-  name: 'Dalley, Rachel '
-  roleName:
-  - dcite:ProjectMember
-  schemaKey: Person
-- awardNumber: UM1MH130981
-  email: edl@alleninstitute.org
-  identifier: 0000-0001-9012-6552
-  includeInCitation: true
-  name: Lein, Ed
-  roleName:
-  - dcite:ProjectLeader
-  schemaKey: Person
-- awardNumber: UM1MH130981
   identifier: https://ror.org/00dcv1019
   includeInCitation: true
   name: Allen Institute for Brian Science
@@ -70,18 +71,42 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
   url: https://www.nimh.nih.gov/
+- awardNumber: R01MH134833
+  email: jeremiah.cohen@alleninstitute.org
+  identifier: 0000-0002-4768-7124
+  includeInCitation: true
+  name: Cohen, Jeremiah
+  roleName:
+  - dcite:ProjectLeader
+  schemaKey: Person
+- awardNumber: R01MH134833
+  email: jayaramc@alleninstitute.org
+  identifier: 0000-0001-6412-0114
+  includeInCitation: true
+  name: 'Chandrashekar, Jayaram '
+  roleName:
+  - dcite:ProjectLeader
+  schemaKey: Person
+- awardNumber: R01MH134833
+  email: yoh.isogai@alleninstitute.org
+  identifier: 0000-0001-7285-1603
+  includeInCitation: true
+  name: 'Isogai, Yoh '
+  roleName:
+  - dcite:ProjectMember
+  schemaKey: Person
 dateCreated: '2026-05-27T21:20:19.405095+00:00'
-description: BICAN HMBA Lein PatchSeq upload (Human) (Q1 2026)
+description: BICAN upload (Human) (Q2 2026)
 ethicsApproval: []
 id: DANDI:001855/draft
 identifier: DANDI:001855
 keywords:
-- Patch-seq, human, multimodal
+- Patch-seq, human
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001855/versions/draft/assets/
-name: 20260623_AIBS_Patchseq_BICAN_HMBA_human
+name: 20260623_AIBS_Patchseq_BICAN_human
 protocol:
 - https://www.protocols.io/view/patch-seq-recording-and-extraction-8epv51n45l1b/v3
 relatedResource: []
@@ -89,7 +114,7 @@ repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
 studyTarget:
-- 'Multimodal classifcation of cell types in the human. '
+- Structure-function cell atlas for norepinephrine and serotonin neurons
 url: https://dandiarchive.org/dandiset/001855/draft
 version: draft
 wasGeneratedBy:
