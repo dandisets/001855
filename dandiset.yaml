@@ -38,7 +38,8 @@ assetsSummary:
   - VoltageClampSeries
 citation: Gonzalez, Limary; Lee, Brian; Allen Institute for Brian Science; National
   Institute of Mental Health; Cohen, Jeremiah; Chandrashekar, Jayaram ; Isogai, Yoh  (2026)
-  20260623_AIBS_Patchseq_BICAN_human (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001855/draft
+  20260623_AIBS_Patchseq_BICAN_R01_Neuromodulation_human (Version 0.260616.2332) [Data
+  set]. DANDI Archive. https://doi.org/10.48324/dandi.001855/0.260616.2332
 contributor:
 - affiliation: []
   awardNumber: UM1MH130981
@@ -96,27 +97,41 @@ contributor:
   - dcite:ProjectMember
   schemaKey: Person
 dateCreated: '2026-05-27T21:20:19.405095+00:00'
-description: BICAN upload (Human) (Q2 2026)
+datePublished: '2026-06-16T23:32:26.789276+00:00'
+description: BICAN R01 Neuromodulation upload (Human) (Q2 2026)
+doi: 10.48324/dandi.001855/0.260616.2332
 ethicsApproval: []
-id: DANDI:001855/draft
+id: DANDI:001855/0.260616.2332
 identifier: DANDI:001855
 keywords:
 - Patch-seq, human
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://api.dandiarchive.org/api/dandisets/001855/versions/draft/assets/
-name: 20260623_AIBS_Patchseq_BICAN_human
+- https://dandiarchive.s3.amazonaws.com/dandisets/001855/0.260616.2332/assets.yaml
+name: 20260623_AIBS_Patchseq_BICAN_R01_Neuromodulation_human
 protocol:
 - https://www.protocols.io/view/patch-seq-recording-and-extraction-8epv51n45l1b/v3
+publishedBy:
+  endDate: '2026-06-16T23:32:26.789276+00:00'
+  id: urn:uuid:1a940088-4179-44a9-bc8a-5d8389875045
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-06-16T23:32:26.789276+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:df8694c4-e5d5-42e7-9611-82813aa0cb80
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
 relatedResource: []
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
 studyTarget:
 - Structure-function cell atlas for norepinephrine and serotonin neurons
-url: https://dandiarchive.org/dandiset/001855/draft
-version: draft
+url: https://dandiarchive.org/dandiset/001855/0.260616.2332
+version: 0.260616.2332
 wasGeneratedBy:
 - name: BICAN
   schemaKey: Project
